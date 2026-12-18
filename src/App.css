@@ -1,0 +1,19 @@
+main {
+  width: 100%;
+  min-height: 85vh;
+}
+
+button {
+  border: none;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+::selection {
+  background-color: #6366f1;
+  color: white;
+}
